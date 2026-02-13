@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- Database Connection -->
+        <property name="hibernate.connection.driver_class">
+            com.mysql.cj.jdbc.Driver
+        </property>
+
+        <property name="hibernate.connection.url">
+            jdbc:mysql://localhost:3306/retail_inventory
+        </property>
+
+        <property name="hibernate.connection.username">
+          root
+        </property>
+
+        <property name="hibernate.connection.password">
+            Lakshmi@2006
+        </property>
+
+        <!-- SQL Dialect -->
+        <property name="hibernate.dialect">
+            org.hibernate.dialect.MySQL8Dialect
+        </property>
+
+        <!-- Auto Table Creation -->
+        <property name="hibernate.hbm2ddl.auto">
+            update
+        </property>
+
+        <!-- Show SQL -->
+        <property name="show_sql">true</property>
+
+        <!-- VERY IMPORTANT: mapping must be LAST -->
+        <mapping class="com.fsad.entity.Product"/>
+
+    </session-factory>
+</hibernate-configuration>
